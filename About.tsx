@@ -1,0 +1,1 @@
+export default function About(){return <section id='about' className='p-8'><h2>About</h2><p>CareerWithRaaj helps students.</p></section>}

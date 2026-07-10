@@ -1,0 +1,1 @@
+export default function Home(){return(<main className='min-h-screen flex items-center justify-center'><section><h1>CareerWithRaaj</h1><p>Your Career. Our Strategy. Your Success.</p></section></main>)}

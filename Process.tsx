@@ -1,0 +1,1 @@
+export default function Process(){return <section className='p-8'><h2>Process</h2></section>}

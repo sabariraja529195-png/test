@@ -1,0 +1,2 @@
+'use client';
+export default function Hero(){return <section className='min-h-[80vh] flex items-center justify-center'><div><h1 className='text-5xl font-bold'>Your Career. Our Strategy. Your Success.</h1></div></section>}

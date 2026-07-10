@@ -1,0 +1,1 @@
+export default function Testimonials(){return <section className='p-8'><h2>Testimonials</h2></section>}

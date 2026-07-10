@@ -1,0 +1,1 @@
+export default function Statistics(){return <section className='p-8'><h2>Statistics</h2></section>}

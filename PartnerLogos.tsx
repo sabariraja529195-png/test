@@ -1,0 +1,1 @@
+export default function PartnerLogos(){return <section className='p-8'><h2>Partner Logos</h2></section>}

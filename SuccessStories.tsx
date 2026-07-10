@@ -1,0 +1,1 @@
+export default function SuccessStories(){return <section className='p-8'><h2>Success Stories</h2></section>}

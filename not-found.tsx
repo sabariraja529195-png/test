@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound(){return <main className='min-h-screen flex flex-col items-center justify-center'><h1>404</h1><p>Page not found.</p><Link href='/'>Go Home</Link></main>}

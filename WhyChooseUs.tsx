@@ -1,0 +1,1 @@
+export default function WhyChooseUs(){return <section className='p-8'><h2>Why Choose Us</h2></section>}

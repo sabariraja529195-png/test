@@ -1,0 +1,1 @@
+export default function Logo(){return <span className='font-bold text-xl text-blue-600'>CareerWithRaaj</span>}

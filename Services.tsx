@@ -1,0 +1,1 @@
+export default function Services(){return <section className='p-8'><h2>Services</h2></section>}
